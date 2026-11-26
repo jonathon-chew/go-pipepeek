@@ -81,7 +81,7 @@ func main() {
 			totalBytes += int64(n)
 
 			if options.Lines {
-				for i := 0; i < n; i++ {
+				for i := range n {
 					if buf[i] == '\n' {
 						totalLines++
 					}
